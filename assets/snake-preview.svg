@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="420" viewBox="0 0 720 420" role="img" aria-label="Classic Snake game preview">
+  <rect width="720" height="420" fill="#f6f7f8"/>
+  <rect x="24" y="24" width="672" height="372" rx="8" fill="#ffffff" stroke="#d9e2ec"/>
+
+  <text x="48" y="66" font-family="Segoe UI, sans-serif" font-size="28" fill="#1f2933">Snake</text>
+  <text x="526" y="66" font-family="Segoe UI, sans-serif" font-size="22" fill="#52606d">Score: 6</text>
+
+  <rect x="48" y="84" width="624" height="288" fill="#fdfefe" stroke="#d9e2ec"/>
+
+  <g stroke="#edf2f7">
+    <path d="M79.2 84V372 M110.4 84V372 M141.6 84V372 M172.8 84V372 M204 84V372 M235.2 84V372 M266.4 84V372 M297.6 84V372 M328.8 84V372 M360 84V372 M391.2 84V372 M422.4 84V372 M453.6 84V372 M484.8 84V372 M516 84V372 M547.2 84V372 M578.4 84V372 M609.6 84V372 M640.8 84V372"/>
+    <path d="M48 98.4H672 M48 112.8H672 M48 127.2H672 M48 141.6H672 M48 156H672 M48 170.4H672 M48 184.8H672 M48 199.2H672 M48 213.6H672 M48 228H672 M48 242.4H672 M48 256.8H672 M48 271.2H672 M48 285.6H672 M48 300H672 M48 314.4H672 M48 328.8H672 M48 343.2H672 M48 357.6H672"/>
+  </g>
+
+  <g fill="#2563eb">
+    <rect x="328.8" y="199.2" width="31.2" height="14.4"/>
+    <rect x="297.6" y="199.2" width="31.2" height="14.4"/>
+    <rect x="266.4" y="199.2" width="31.2" height="14.4"/>
+    <rect x="235.2" y="199.2" width="31.2" height="14.4"/>
+    <rect x="235.2" y="184.8" width="31.2" height="14.4"/>
+    <rect x="235.2" y="170.4" width="31.2" height="14.4"/>
+  </g>
+
+  <rect x="484.8" y="256.8" width="31.2" height="14.4" fill="#d64545"/>
+
+  <rect x="48" y="380" width="120" height="10" fill="#d9e2ec"/>
+  <rect x="176" y="380" width="120" height="10" fill="#d9e2ec"/>
+</svg>

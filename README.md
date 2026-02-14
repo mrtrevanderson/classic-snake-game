@@ -2,6 +2,8 @@
 
 A minimal browser-based implementation of the classic Snake game.
 
+![Snake game preview](assets/snake-preview.svg)
+
 ## Features
 
 - Grid-based snake movement
